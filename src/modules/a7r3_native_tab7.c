@@ -1573,11 +1573,6 @@ static void *g_sub_dof_p2_ptrs[3] = {
 static struct cmn_setting_node g_sub_dof_pages[2];
 static void *g_sub_dof_page_ptrs[2] = { &g_sub_dof_pages[0], &g_sub_dof_pages[1] };
 
-static struct cmn_setting_node g_p5_nodes[3];
-static void *g_p5_ptrs[3] = {
-    &g_p5_nodes[0], &g_p5_nodes[1], &g_p5_nodes[2]
-};
-
 /* Group 2: 拍摄功能增强 (2 pages: 6 + 4 = 10 items — max 6 items/page) */
 static struct cmn_setting_node g_grp_shoot_nodes[10];
 static void *g_grp_shoot_p1_ptrs[6] = {
